@@ -132,10 +132,7 @@ export const TopBar: React.FC<TopBarProps> = ({
               onClick={onToggleMobileMenu}
               aria-label="Toggle navigation menu"
               className="lg:hidden p-2 rounded-lg border border-slate-200 dark:border-emerald-900/60 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-emerald-950/60 cursor-pointer"
-            >
-              <Menu className="w-5 h-5" />
-            </button>
-
+                         <img src="/logo.png.jpg" alt="AGROSMART Logo" className="w-10 h-10 rounded-xl object-cover border border-emerald-500/40 shrink-0 shadow-sm" />
             <button
               type="button"
               onClick={() => onNavigate('dashboard')}
