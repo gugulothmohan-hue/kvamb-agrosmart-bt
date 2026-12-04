@@ -5,7 +5,6 @@ import {
   Cpu,
   Download,
   Globe,
-  Leaf,
   Menu,
   Moon,
   Radio,
@@ -123,27 +122,22 @@ export const TopBar: React.FC<TopBarProps> = ({
       )}
 
       {/* Main Header */}
-      <header className="bg-white/95 dark:bg-[#08130e]/95 backdrop-blur-md border-b border-slate-200 dark:border-emerald-950/80 px-4 lg:px-6 py-3">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          {/* Left: Brand + Subtitle + Install PWA */}
-          <div className="flex items-center gap-3 min-w-0">
-            <button
+                  <button
               type="button"
               onClick={onToggleMobileMenu}
               aria-label="Toggle navigation menu"
               className="lg:hidden p-2 rounded-lg border border-slate-200 dark:border-emerald-900/60 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-emerald-950/60 cursor-pointer"
-                         <img src="/logo.png.jpg" alt="AGROSMART Logo" className="w-10 h-10 rounded-xl object-cover border border-emerald-500/40 shrink-0 shadow-sm" />
+            >
+              <Menu className="w-5 h-5" />
+            </button>
+
             <button
               type="button"
               onClick={() => onNavigate('dashboard')}
               className="flex items-center gap-3 text-left cursor-pointer group"
             >
-              <div className="w-10 h-10 rounded-xl bg-emerald-600 dark:bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center text-white dark:text-emerald-400 shrink-0">
-                <Leaf className="w-5 h-5" />
-              </div>
+              <img src="/logo.png.jpg" alt="AGROSMART Logo" className="w-10 h-10 rounded-xl object-cover border border-emerald-500/40 shrink-0 shadow-sm" />
               <div className="min-w-0">
-                <div className="flex items-center gap-2">
-                  <span className="font-display font-bold text-lg tracking-tight text-slate-900 dark:text-white whitespace-nowrap">
                     AGROSMART
                   </span>
                   <span className="px-1.5 py-0.5 text-[11px] font-mono font-semibold rounded bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30 whitespace-nowrap">
