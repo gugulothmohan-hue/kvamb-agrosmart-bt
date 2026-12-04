@@ -12,7 +12,7 @@ export default defineConfig(() => {
       tailwindcss(),
       VitePWA({
         registerType: 'autoUpdate',
-        includeAssets: ['icon.svg', 'apple-touch-icon.png'],
+        includeAssets: ['logo.png.jpg'],
         manifest: {
           id: '/',
           name: 'AGROSMART V2.5 — Smart Plant Requirement Detection',
@@ -24,26 +24,26 @@ export default defineConfig(() => {
           display: 'standalone',
           start_url: '/',
           scope: '/',
-          icons: [
-            {
-              src: '/pwa-192x192.png',
-              sizes: '192x192',
-              type: 'image/png',
-              purpose: 'any',
-            },
-            {
-              src: '/pwa-512x512.png',
-              sizes: '512x512',
-              type: 'image/png',
-              purpose: 'any',
-            },
-            {
-              src: '/pwa-maskable-512x512.png',
-              sizes: '512x512',
-              type: 'image/png',
-              purpose: 'maskable',
-            },
-          ],
+                  icons: [
+          {
+            src: '/logo.png.jpg',
+            sizes: '192x192',
+            type: 'image/jpeg',
+            purpose: 'any',
+          },
+          {
+            src: '/logo.png.jpg',
+            sizes: '512x512',
+            type: 'image/jpeg',
+            purpose: 'any',
+          },
+          {
+            src: '/logo.png.jpg',
+            sizes: '512x512',
+            type: 'image/jpeg',
+            purpose: 'maskable',
+          },
+        ],
         },
         workbox: {
           globPatterns: ['**/*.{js,css,html,ico,png,svg,jpg,woff,woff2}'],
