@@ -10,7 +10,7 @@ import {PlantSelectorView} from './components/PlantSelectorView';
 import {RequirementDetectorView} from './components/RequirementDetectorView';
 import {SensorMonitoringView} from './components/SensorMonitoringView';
 import {Sidebar} from './components/Sidebar';
-import {TopBar} from './components/TopBar;
+import {TopBar} from './components/TopBar';
 import {DEFAULT_PLANTS} from './data/plants';
 import type {
   ConnectionMode,
